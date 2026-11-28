@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "logwatch"
+version = "0.2.0"
+description = "Rotation-aware logfile watcher with regex filtering, alert cooldowns, webhooks, and JSON output."
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+logwatch = "logwatch:main"
+
+[tool.setuptools]
+py-modules = ["logwatch"]
